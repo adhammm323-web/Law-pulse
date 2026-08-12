@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *{
     padding: 0px;
     margin: 0px;
@@ -72,3 +73,21 @@ cursor: pointer;
     border-bottom-color: #c9a24b;
     border-bottom-style: solid;
 }
+=======
+body{
+    padding: 0px;
+    margin: 0px;
+    background-color: #f5f5f5;
+}
+
+nav{
+    background-color: #2c3e50;
+    padding: 20px;
+}
+
+a{ 
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+>>>>>>> 1c3c9d39b15fbe0970280ec174b7514d08bb07b6
