@@ -1,15 +1,74 @@
-body{
-        padding: 0px;
-        margin: 0px;
-    }
-
-nav{
-    background-color: brown;
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.header{
+        
+    background-color: #101010;
+    height: 60vh;
+    color: white;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 30px;
+    gap: 20px;
+}
+.center-nav{
+    width: 50%;
+}
+.left-nav h2{
+color: #c9a24b;
+cursor: pointer;
+}
+.center-nav ul {
+    display: flex;
+    justify-content: flex-end;
+}
+.center-nav li {
+    display: flex;    
+    list-style: none;
     padding: 20px;
 }
-a{ 
-    color: white;
+.center-nav li a{ 
     text-decoration: none;
-    margin-right: 20px;
+    color: white; 
+}
+.center-nav li a:hover{
+    color: #c9a24b;
+    border-bottom: 1px;
+    border-bottom-color: #c9a24b;
+    border-bottom-style: solid;
+    padding-bottom:2px ;
+}
 
+.header a{ 
+    text-decoration: none;
+    color: white; 
+    
+}
+.header .content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;  
+}
+.header .content h1,
+.header .content p{
+    padding-bottom: 25px;
+
+}
+.header .content button{
+    background-color: #c9a24b;    
+    color: #101010;
+    padding: 15px 25px;
+    font-size: 15px;
+    border: 0;
+}
+.header .content button:hover{
+    background-color: #c5942a;
+    color: #101010;
+    border-bottom-color: #c9a24b;
+    border-bottom-style: solid;
 }
